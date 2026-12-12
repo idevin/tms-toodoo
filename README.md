@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/readme-header.jpg" alt="tms-toodoo header" width="100%"></p>
+
 # Too.Doo.
 
 Simple Todo list with foundationJS and Django framework
